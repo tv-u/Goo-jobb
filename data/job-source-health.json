@@ -1,9 +1,9 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-07T09:55:35.317511+00:00",
+  "generatedAt": "2026-12-08T03:03:42.584184+00:00",
   "sourceCount": 20,
-  "healthySources": 17,
-  "failedSources": 3,
+  "healthySources": 14,
+  "failedSources": 6,
   "networkGroups": [
     "arbeitnow",
     "himalayas",
@@ -19,8 +19,8 @@
       "url": "https://remoteok.com/api",
       "ok": true,
       "httpStatus": 200,
-      "count": 99,
-      "durationMs": 928
+      "count": 100,
+      "durationMs": 587
     },
     {
       "id": "remoteok-rss",
@@ -30,7 +30,7 @@
       "ok": false,
       "httpStatus": null,
       "count": 0,
-      "durationMs": 110,
+      "durationMs": 50,
       "error": "HTTP Error 410: Gone"
     },
     {
@@ -41,7 +41,7 @@
       "ok": true,
       "httpStatus": 200,
       "count": 100,
-      "durationMs": 929
+      "durationMs": 1070
     },
     {
       "id": "wwr-programming",
@@ -51,7 +51,7 @@
       "ok": true,
       "httpStatus": 200,
       "count": 25,
-      "durationMs": 204
+      "durationMs": 210
     },
     {
       "id": "wwr-fullstack",
@@ -60,18 +60,19 @@
       "url": "https://weworkremotely.com/categories/remote-full-stack-programming-jobs.rss",
       "ok": true,
       "httpStatus": 200,
-      "count": 383,
-      "durationMs": 1371
+      "count": 398,
+      "durationMs": 1560
     },
     {
       "id": "wwr-backend",
       "source": "WWR Back End",
       "networkGroup": "wwr",
       "url": "https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss",
-      "ok": true,
-      "httpStatus": 200,
-      "count": 33,
-      "durationMs": 283
+      "ok": false,
+      "httpStatus": null,
+      "count": 0,
+      "durationMs": 30016,
+      "error": "The read operation timed out"
     },
     {
       "id": "wwr-frontend",
@@ -80,8 +81,8 @@
       "url": "https://weworkremotely.com/categories/remote-front-end-programming-jobs.rss",
       "ok": true,
       "httpStatus": 200,
-      "count": 50,
-      "durationMs": 854
+      "count": 52,
+      "durationMs": 1102
     },
     {
       "id": "wwr-devops",
@@ -90,8 +91,8 @@
       "url": "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss",
       "ok": true,
       "httpStatus": 200,
-      "count": 204,
-      "durationMs": 982
+      "count": 212,
+      "durationMs": 4004
     },
     {
       "id": "wwr-design",
@@ -100,8 +101,8 @@
       "url": "https://weworkremotely.com/categories/remote-design-jobs.rss",
       "ok": true,
       "httpStatus": 200,
-      "count": 47,
-      "durationMs": 366
+      "count": 48,
+      "durationMs": 2391
     },
     {
       "id": "wwr-support",
@@ -110,8 +111,8 @@
       "url": "https://weworkremotely.com/categories/remote-customer-support-jobs.rss",
       "ok": true,
       "httpStatus": 200,
-      "count": 177,
-      "durationMs": 997
+      "count": 183,
+      "durationMs": 3193
     },
     {
       "id": "wwr-sales",
@@ -120,18 +121,19 @@
       "url": "https://weworkremotely.com/categories/remote-sales-and-marketing-jobs.rss",
       "ok": true,
       "httpStatus": 200,
-      "count": 554,
-      "durationMs": 2362
+      "count": 567,
+      "durationMs": 4879
     },
     {
       "id": "wwr-management",
       "source": "WWR Management Finance",
       "networkGroup": "wwr",
       "url": "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss",
-      "ok": true,
-      "httpStatus": 200,
-      "count": 179,
-      "durationMs": 706
+      "ok": false,
+      "httpStatus": null,
+      "count": 0,
+      "durationMs": 30022,
+      "error": "The read operation timed out"
     },
     {
       "id": "wwr-product",
@@ -140,18 +142,19 @@
       "url": "https://weworkremotely.com/categories/remote-product-jobs.rss",
       "ok": true,
       "httpStatus": 200,
-      "count": 213,
-      "durationMs": 872
+      "count": 221,
+      "durationMs": 2958
     },
     {
       "id": "wwr-other",
       "source": "WWR Other",
       "networkGroup": "wwr",
       "url": "https://weworkremotely.com/categories/all-other-remote-jobs.rss",
-      "ok": true,
-      "httpStatus": 200,
-      "count": 353,
-      "durationMs": 1749
+      "ok": false,
+      "httpStatus": null,
+      "count": 0,
+      "durationMs": 30029,
+      "error": "The read operation timed out"
     },
     {
       "id": "remotive",
@@ -161,7 +164,7 @@
       "ok": false,
       "httpStatus": null,
       "count": 0,
-      "durationMs": 3604,
+      "durationMs": 194,
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -172,7 +175,7 @@
       "ok": true,
       "httpStatus": 200,
       "count": 300,
-      "durationMs": 292
+      "durationMs": 293
     },
     {
       "id": "himalayas",
@@ -182,7 +185,7 @@
       "ok": true,
       "httpStatus": 200,
       "count": 20,
-      "durationMs": 230
+      "durationMs": 113
     },
     {
       "id": "jobicy",
@@ -192,7 +195,7 @@
       "ok": true,
       "httpStatus": 200,
       "count": 100,
-      "durationMs": 353
+      "durationMs": 288
     },
     {
       "id": "workingnomads",
@@ -202,7 +205,7 @@
       "ok": false,
       "httpStatus": null,
       "count": 0,
-      "durationMs": 742,
+      "durationMs": 331,
       "error": "not well-formed (invalid token): line 6, column 21"
     },
     {
@@ -213,7 +216,7 @@
       "ok": true,
       "httpStatus": 200,
       "count": 0,
-      "durationMs": 54
+      "durationMs": 74
     }
   ]
 }

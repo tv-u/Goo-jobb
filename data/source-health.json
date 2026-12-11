@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:54:42.482021+00:00",
+  "updated_at": "2026-12-11T15:58:37.052286+00:00",
   "total_sources": 9,
   "live_sources": 8,
   "failed_sources": 1,
@@ -10,9 +10,9 @@
       "status": "LIVE",
       "http_status": 200,
       "jobs_seen": 300,
-      "jobs_added": 283,
-      "jobs_updated": 17,
-      "checked_at": "2026-12-11T00:54:15.047409+00:00"
+      "jobs_added": 234,
+      "jobs_updated": 66,
+      "checked_at": "2026-12-11T15:58:10.009330+00:00"
     },
     {
       "id": "remoteok",
@@ -20,19 +20,19 @@
       "status": "LIVE",
       "http_status": 200,
       "jobs_seen": 100,
-      "jobs_added": 19,
-      "jobs_updated": 81,
-      "checked_at": "2026-12-11T00:54:15.165782+00:00"
+      "jobs_added": 13,
+      "jobs_updated": 87,
+      "checked_at": "2026-12-11T15:58:10.114001+00:00"
     },
     {
       "id": "remotive",
       "name": "Remotive",
       "status": "LIVE",
       "http_status": 200,
-      "jobs_seen": 14,
+      "jobs_seen": 13,
       "jobs_added": 0,
-      "jobs_updated": 14,
-      "checked_at": "2026-12-11T00:54:15.622275+00:00"
+      "jobs_updated": 13,
+      "checked_at": "2026-12-11T15:58:10.715901+00:00"
     },
     {
       "id": "jobicy",
@@ -42,7 +42,7 @@
       "jobs_seen": 0,
       "jobs_added": 0,
       "jobs_updated": 0,
-      "checked_at": "2026-12-11T00:54:15.677199+00:00"
+      "checked_at": "2026-12-11T15:58:10.765983+00:00"
     },
     {
       "id": "himalayas",
@@ -52,17 +52,17 @@
       "jobs_seen": 0,
       "jobs_added": 0,
       "jobs_updated": 0,
-      "checked_at": "2026-12-11T00:54:15.960195+00:00"
+      "checked_at": "2026-12-11T15:58:11.036859+00:00"
     },
     {
       "id": "workingnomads",
       "name": "Working Nomads",
       "status": "LIVE",
       "http_status": 200,
-      "jobs_seen": 41,
-      "jobs_added": 19,
-      "jobs_updated": 22,
-      "checked_at": "2026-12-11T00:54:16.010173+00:00"
+      "jobs_seen": 39,
+      "jobs_added": 0,
+      "jobs_updated": 39,
+      "checked_at": "2026-12-11T15:58:11.096217+00:00"
     },
     {
       "id": "remotejobs",
@@ -72,7 +72,7 @@
       "jobs_added": 0,
       "jobs_updated": 0,
       "error": "The read operation timed out",
-      "checked_at": "2026-12-11T00:54:16.553035+00:00"
+      "checked_at": "2026-12-11T15:58:11.202711+00:00"
     },
     {
       "id": "jobspresso",
@@ -82,7 +82,7 @@
       "jobs_seen": 0,
       "jobs_added": 0,
       "jobs_updated": 0,
-      "checked_at": "2026-12-11T00:54:41.610193+00:00"
+      "checked_at": "2026-12-11T15:58:36.270251+00:00"
     },
     {
       "id": "wwr",
@@ -92,7 +92,7 @@
       "jobs_seen": 100,
       "jobs_added": 98,
       "jobs_updated": 2,
-      "checked_at": "2026-12-11T00:54:41.990270+00:00"
+      "checked_at": "2026-12-11T15:58:36.404458+00:00"
     }
   ]
 }
